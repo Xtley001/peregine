@@ -1,3 +1,6 @@
 .env
 *.env
 target/
+
+# Local-only handoff brief — pasted manually into the Codespace chat, never pushed.
+CODESPACE_HANDOFF.md
