@@ -1,0 +1,25 @@
+[profile.default]
+src     = "src"
+out     = "out"
+libs    = ["lib"]
+test    = "test"
+script  = "script"
+solc    = "0.8.28"
+
+# Monad supports EIP-1153 transient storage (TSTORE/TLOAD)
+# and EIP-5656 MCOPY — enable via via-ir for full optimisation
+via_ir    = true
+optimizer = true
+optimizer_runs = 1000000  # deployed once, called millions of times
+
+# Enable all Cancun opcodes (EIP-1153, EIP-5656, EIP-4844 blobs ignored)
+evm_version = "cancun"
+
+[profile.default.fuzz]
+runs = 10000
+
+[rpc_endpoints]
+monad = "${MONAD_WS_URL}"
+
+[etherscan]
+monad = { key = "not-required", url = "${MONAD_EXPLORER_URL}" }

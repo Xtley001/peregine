@@ -1,0 +1,9 @@
+# Normalize line endings to LF in the repo. The bot, scripts, and deploy target
+# all run on Linux; CRLF would break the shell scripts and systemd unit.
+* text=auto eol=lf
+*.sh   text eol=lf
+*.rs   text eol=lf
+*.sol  text eol=lf
+*.toml text eol=lf
+*.md   text eol=lf
+*.service text eol=lf
